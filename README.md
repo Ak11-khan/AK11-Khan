@@ -1,21 +1,52 @@
 ## Hi, I'm Arfa Khan 👋
 
-**Software Developer | Python, LLM & Agentic AI | React, Node.js, Laravel**
+**Software Developer | Python, LLM & Agentic AI | RAG, Ollama, n8n | React, Node.js, Laravel**
 
 I'm a software developer with 6+ years of experience building web applications, from clean, user-friendly interfaces to the APIs and databases behind them. Today I also build AI applications in Python: LLM-powered agents, retrieval-augmented generation (RAG), and multi-step workflows on local models.
+
+I started my career in QA testing, so quality matters to me: clean, maintainable code, careful testing, and strong performance.
 
 - 🔭 Currently building AI tools that solve everyday problems
 - 🌱 Learning AWS (Lambda, S3, DynamoDB) for serverless apps
 - 🤝 Open to Software Developer, Full-Stack, and AI/LLM Engineer roles
 
+## ✨ Highlights
+
+- Built a product support portal from scratch with separate admin and client dashboards
+- Improved dashboard navigation efficiency by 70% with a UI redesign and reusable components
+- Built a real-time WebSocket chat app that cut customer response time by 40%
+- Reduced page load times by 30–40% through code and SQL optimization
+- Delivered 20+ features that helped increase company revenue by 25%
+
 ## 🚀 Featured Projects
 
-| Project | What it does | Tech |
+| Project | What it does | Tech | Live |
+|---|---|---|---|
+| 🛡️ [**Scam Shield**](https://github.com/Ak11-khan/scam-shield) | A private, on-device AI assistant that helps older adults check if a message is safe, suspicious, or a scam | Python, Streamlit, Ollama, RAG | |
+| 🚗 **NorthstarAuto (AVA)** | Auto insurance portal (classroom prototype) with AVA, an AI assistant that explains policies in plain language | AI assistant, Vercel | [Demo](https://northstar-auto.vercel.app) |
+| 🎯 **ThinkFlux AI** *(in progress)* | Interview preparation platform: resume match, cover letters, and AI-scored mock interviews (typed or by voice) | React, Node.js, Express, MongoDB, Gemini | |
+| 💼 [**Portfolio**](https://github.com/Ak11-khan/Portfolio) | My projects, skills, and experience in one place | React, Vite | [Visit](https://portfolio-gjh1.vercel.app) |
+
+## 🧩 More Projects
+
+| Project | What it does | Tech | Live |
+|---|---|---|---|
+| 💬 [**Laravel Realtime Chat**](https://github.com/Ak11-khan/laravel-realtime-chat) | One-to-one chat with live messages, online/offline status, user search and groups | Laravel, Pusher, Laravel Echo, jQuery | |
+| 🍪 [**Sugar Lane Bakery**](https://github.com/Ak11-khan/sugar-lane-bakery) | Online bakery shop with filters, a "build your own cookie box" feature and a saved cart | HTML, CSS, JavaScript | [Demo](https://ak11-khan.github.io/sugar-lane-bakery/) |
+| 🛒 [**Grocery Store (PHP)**](https://github.com/Ak11-khan/grocery-store-php) → [**Laravel version**](https://github.com/Ak11-khan/grocery-store-laravel) | E-commerce store with an admin panel, first in plain PHP, then rebuilt in Laravel | PHP, MySQL, Laravel | |
+| ✅ [**My To-Do List**](https://github.com/Ak11-khan/my-todo-list) | Add, tick, filter and delete tasks, saved in the browser. Tested on every push with Playwright and GitHub Actions | HTML, CSS, JavaScript, Playwright, GitHub Actions | [Demo](https://ak11-khan.github.io/my-todo-list/) |
+
+## 💼 Experience
+
+| Role | Company | When |
 |---|---|---|
-| 🛡️ [**Scam Shield**](https://github.com/Ak11-khan/scam-shield) | A private, on-device AI assistant that helps older adults check if a message is safe, suspicious, or a scam | Python, Streamlit, Ollama, RAG |
-| 🚗 [**NorthstarAuto (AVA)**](https://northstar-auto.vercel.app) | Auto insurance portal (classroom prototype) with AVA, an AI assistant that explains policies in plain language | AI assistant, Vercel |
-| 🎯 **ThinkFlux AI** *(in progress)* | Interview preparation platform: resume match, cover letters, and AI-scored mock interviews (typed or by voice) | React, Node.js, Express, MongoDB, Gemini |
-| 💼 [**Portfolio**](https://portfolio-gjh1.vercel.app) | My projects, skills, and experience in one place | React, Vite |
+| Web Developer & Digital Marketing Associate | 3 Ace Technologies | 2024 – 2026 |
+| Software Developer | MatSing | 2025 |
+| Software Developer | A#1 Air, Inc. | 2022 – 2024 |
+| Junior Developer | Alpha AI Solutions | 2019 – 2022 |
+| Quality Assurance Tester | Unity Analytics | 2018 – 2019 |
+
+🎓 BS in Computer Science, Sir Syed University of Engineering & Technology
 
 ## 🛠 Tech Stack
 
@@ -46,13 +77,15 @@ I'm a software developer with 6+ years of experience building web applications, 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Tools & Cloud**
+**Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ## 🌍 Connect with Me
