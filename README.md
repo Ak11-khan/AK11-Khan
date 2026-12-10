@@ -34,7 +34,7 @@ I started my career in QA testing, so quality matters to me: clean, maintainable
 | 💬 [**Laravel Realtime Chat**](https://github.com/Ak11-khan/laravel-realtime-chat) | One-to-one chat with live messages, online/offline status, user search and groups | Laravel, Pusher, Laravel Echo, jQuery | |
 | 🍪 [**Sugar Lane Bakery**](https://github.com/Ak11-khan/sugar-lane-bakery) | Online bakery shop with filters, a "build your own cookie box" feature and a saved cart | HTML, CSS, JavaScript | [Demo](https://ak11-khan.github.io/sugar-lane-bakery/) |
 | 🛒 [**Grocery Store (PHP)**](https://github.com/Ak11-khan/grocery-store-php) → [**Laravel version**](https://github.com/Ak11-khan/grocery-store-laravel) | E-commerce store with an admin panel, first in plain PHP, then rebuilt in Laravel | PHP, MySQL, Laravel | |
-| ✅ [**My To-Do List**](https://github.com/Ak11-khan/my-todo-list) | Add, tick, filter and delete tasks, saved in the browser | HTML, CSS, JavaScript | [Demo](https://ak11-khan.github.io/my-todo-list/) |
+| ✅ [**My To-Do List**](https://github.com/Ak11-khan/my-todo-list) | Add, tick, filter and delete tasks, saved in the browser. Tested on every push with Playwright and GitHub Actions | HTML, CSS, JavaScript, Playwright, GitHub Actions | [Demo](https://ak11-khan.github.io/my-todo-list/) |
 
 ## 💼 Experience
 
@@ -82,6 +82,8 @@ I started my career in QA testing, so quality matters to me: clean, maintainable
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
